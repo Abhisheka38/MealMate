@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">MealMate</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Welcome to MealMate</string>
+    <string name="welcome_sub">Your personal meal planner and grocery assistant</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Login/Register -->
+    <string name="login_title">Login</string>
+    <string name="register_title">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="no_account">Don’t have an account? Register</string>
+    <string name="have_account">Already have an account? Login</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">MealMate Dashboard</string>
+    <string name="today_meals">Today’s Meals</string>
+    <string name="weekly_plan">Weekly Planner</string>
+    <string name="grocery_list">Grocery List</string>
+    <string name="recipes">Recipes</string>
+    <string name="chat">Chat Assistant</string>
+    <string name="profile">Profile</string>
+</resources>
